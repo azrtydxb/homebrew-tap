@@ -3,7 +3,6 @@
 class Procoder < Formula
   desc "Senior-developer discipline for AI coding agents"
   homepage "https://github.com/azrtydxb/procoder"
-  version "3.15.0"
   license "Apache-2.0"
 
   on_macos do

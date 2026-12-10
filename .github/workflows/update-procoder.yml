@@ -32,7 +32,7 @@ jobs:
             echo "formula already matches the latest release"
             exit 0
           fi
-          version=$(sed -n 's/^  version "\(.*\)"$/\1/p' Formula/procoder.rb)
+          version=$(sed -n 's#.*/download/v\([^/]*\)/.*#\1#p' Formula/procoder.rb | head -1)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "procoder $version"

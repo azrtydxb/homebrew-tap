@@ -43,7 +43,6 @@ cat >"$formula" <<RUBY
 class Procoder < Formula
   desc "Senior-developer discipline for AI coding agents"
   homepage "https://github.com/$repo"
-  version "$version"
   license "Apache-2.0"
 
   on_macos do
