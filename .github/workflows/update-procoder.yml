@@ -1,12 +1,11 @@
 name: update-procoder
 
 # Keeps Formula/procoder.rb on the latest procoder release. procoder's own
-# release job publishes binaries and SHA256SUMS; this reads them back, so no
-# token from the procoder repository is needed and the tap trails a release
-# by an hour at most. Run it by hand from the Actions tab to update at once.
+# release job publishes binaries and SHA256SUMS, then starts this workflow;
+# this reads them back, so every version and checksum comes from a published
+# release. An hourly schedule ran it first and never fired once, so the
+# release starts it instead. Run it by hand from the Actions tab at any time.
 on:
-  schedule:
-    - cron: "41 * * * *"
   workflow_dispatch:
 
 permissions:
